@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: rgb(76, 102, 87)
+}
+
+#playing-cards{
+    display:flex;
+    font-size:1.8rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card{
+    display:flex;
+    font-weight: 600;
+    box-shadow: 1px 1px 1px black;
+    background:rgb(49, 59, 52);;
+    color:rgb(49, 59, 52);;
+    margin:80px 20px 80px 20px;
+    justify-content:space-between;
+    border:1px solid black;
+    width:200px;
+    height:300px;
+    border-radius: 10px;
+    padding: 3px;
+}
+
+.card:hover{
+  background-color: white;
+  color:black;
+
+}
+.middle{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size:4rem;
+}
+
+.right{
+    display:flex;
+    flex-direction:column;
+    rotate: 180deg;
+}
+
+.rotate-items{
+    rotate: 180deg;
+}
+
+.red{
+    color: rgb(49, 59, 52);
+}
+.red:hover{
+    color: red;
+}
